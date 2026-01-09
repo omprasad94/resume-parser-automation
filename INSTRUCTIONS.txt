@@ -1,0 +1,122 @@
+================================================================================
+                    RESUME PARSER AUTOMATION - SETUP GUIDE
+================================================================================
+
+Automatically extracts candidate details from resumes and saves them to Excel!
+
+================================================================================
+WHAT YOU NEED
+================================================================================
+- Windows/Mac/Linux computer
+- Python 3.11 or higher
+- Internet connection (for initial setup)
+
+================================================================================
+INSTALLATION STEPS
+================================================================================
+
+STEP 1: Install Python
+----------------------
+1. Go to: https://www.python.org/downloads/
+2. Download the latest version
+3. IMPORTANT: During installation, CHECK THE BOX "Add Python to PATH"
+4. Click "Install Now"
+5. Verify installation:
+   - Open Command Prompt (Windows) or Terminal (Mac)
+   - Type: python --version
+   - You should see: Python 3.11.x or higher
+
+STEP 2: Download and Extract This Folder
+-----------------------------------------
+1. If you received a ZIP file, extract it to your Desktop
+2. Make sure all files are in one folder
+
+STEP 3: Run the Setup Script
+-----------------------------
+
+FOR WINDOWS USERS:
+- Find the file: setup.bat
+- Double-click it
+- Wait for installation to complete (3-5 minutes)
+- You'll see "Setup Complete!" when done
+
+FOR MAC/LINUX USERS:
+- Right-click the folder and select "Open in Terminal"
+- Type: chmod +x setup.sh
+- Press Enter
+- Type: ./setup.sh
+- Press Enter
+- Wait for installation to complete
+
+STEP 4: Start the Automation
+-----------------------------
+
+FOR WINDOWS USERS:
+- Double-click: start_resume_parser.bat
+- A window will open showing the automation is running
+
+FOR MAC/LINUX USERS:
+- Open Terminal in this folder
+- Type: ./start_resume_parser.sh
+- Press Enter
+
+================================================================================
+HOW TO USE
+================================================================================
+
+1. Make sure the automation is running (see Step 4 above)
+
+2. Download any resume in PDF or DOCX format to your Downloads folder
+
+3. The automation will automatically:
+   - Detect the new resume
+   - Extract: Name, Phone, Email, Skills
+   - Save everything to: resume_tracker.xlsx
+
+4. Open resume_tracker.xlsx to see all extracted data
+
+5. To stop the automation: Press Ctrl+C in the terminal window
+
+================================================================================
+CUSTOMIZATION
+================================================================================
+
+Change the Monitored Folder:
+- Open resume_parser.py in any text editor
+- Find line 147: DOWNLOADS_FOLDER = str(Path.home() / "Downloads")
+- Change "Downloads" to your desired folder name
+- Save the file
+
+Add More Skills:
+- Open resume_parser.py
+- Find the skill_keywords list (around line 70)
+- Add your skills in quotes, separated by commas
+- Example: 'photoshop', 'figma', 'ui design'
+
+================================================================================
+TROUBLESHOOTING
+================================================================================
+
+Problem: "Python is not recognized"
+Solution: Python is not installed or not added to PATH
+         Reinstall Python and check "Add Python to PATH"
+
+Problem: "Module not found"
+Solution: Run the setup script again (setup.bat or setup.sh)
+
+Problem: No data is being extracted
+Solution: Make sure the resume is a PDF or DOCX file
+         Some PDFs are scanned images and won't work
+
+Problem: Excel file won't open
+Solution: Close Excel before running the automation
+
+================================================================================
+NEED HELP?
+================================================================================
+
+Contact: [Your Name]
+Email: [Your Email]
+Phone: [Your Phone]
+
+================================================================================
